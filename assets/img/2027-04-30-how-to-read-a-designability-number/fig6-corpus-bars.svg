@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 618" width="920" height="618" role="img">
+<style>
+  :root{--bg:#ffffff;--fg:#14181a;--mut:#5d6a6e;--fnt:#8a979b;--grid:#e3e8e8;
+    --s1:#1d4ed8;--s2:#6d28d9;--s3:#0f766e;--s4:#b45309;--s5:#7c2d12;
+    --s6:#334155;--s7:#be185d;--s8:#4d7c0f;--s9:#b91c1c}
+  @media (prefers-color-scheme:dark){:root{--bg:#12181a;--fg:#e8edee;--mut:#9aa8ac;--fnt:#728084;
+    --grid:#2a3337;
+    --s1:#60a5fa;--s2:#a78bfa;--s3:#2dd4bf;--s4:#fbbf24;--s5:#fb923c;
+    --s6:#94a3b8;--s7:#f472b6;--s8:#a3e635;--s9:#fb7185}}
+  .bg{fill:var(--bg)} .gl{stroke:var(--grid);stroke-width:1;fill:none}
+  .ax{stroke:var(--mut);stroke-width:1.4;fill:none}
+  text{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .tick{font-size:12px;fill:var(--fnt)} .ttl{font-size:14px;font-weight:600;fill:var(--fg)}
+  .grp{font-size:12.5px;font-weight:600;fill:var(--fg)}
+  .row{font-size:12.5px;fill:var(--mut)} .note{font-size:11.5px;fill:var(--mut)}
+  .vw{font-size:11px;fill:var(--fnt)} .vs{font-size:11.5px;font-weight:600}
+</style>
+<rect class="bg" x="0" y="0" width="920" height="618"/>
+<text class="ttl" x="38.0" y="26.0">The corpus axis at the wide sampler, one block per experiment</text>
+<line class="gl" x1="288.0" x2="288.0" y1="50" y2="556"/>
+<text class="tick" x="288.0" y="574.0" text-anchor="middle">0%</text>
+<line class="gl" x1="404.4" x2="404.4" y1="50" y2="556"/>
+<text class="tick" x="404.4" y="574.0" text-anchor="middle">5%</text>
+<line class="gl" x1="520.7" x2="520.7" y1="50" y2="556"/>
+<text class="tick" x="520.7" y="574.0" text-anchor="middle">10%</text>
+<line class="gl" x1="637.1" x2="637.1" y1="50" y2="556"/>
+<text class="tick" x="637.1" y="574.0" text-anchor="middle">15%</text>
+<line class="gl" x1="753.5" x2="753.5" y1="50" y2="556"/>
+<text class="tick" x="753.5" y="574.0" text-anchor="middle">20%</text>
+<rect class="bg" x="33" y="57" width="319.2" height="22"/>
+<text class="grp" x="38.0" y="72.0">AF-ESM dose, large families at natural frequency</text>
+<text class="row" x="276.0" y="103.0" text-anchor="end">0%, PDB + AlphaFold SwissProt</text>
+<rect x="288" y="91" width="472.4" height="8" fill="var(--s1)" opacity="0.32" rx="1"/>
+<rect x="288" y="102" width="272.3" height="8" fill="var(--s1)" rx="1"/>
+<text class="vw" x="766.4" y="99.0">20.3</text>
+<text class="vs" x="566.3" y="110.0" fill="var(--s1)">11.7</text>
+<text class="row" x="276.0" y="133.0" text-anchor="end">30%, representatives seen once</text>
+<rect x="288" y="121" width="418.9" height="8" fill="var(--s3)" opacity="0.32" rx="1"/>
+<rect x="288" y="132" width="200.1" height="8" fill="var(--s3)" rx="1"/>
+<text class="vw" x="712.9" y="129.0">18.0</text>
+<text class="vs" x="494.1" y="140.0" fill="var(--s3)">8.6</text>
+<text class="row" x="276.0" y="163.0" text-anchor="end">60%</text>
+<rect x="288" y="151" width="272.3" height="8" fill="var(--s7)" opacity="0.32" rx="1"/>
+<rect x="288" y="162" width="137.3" height="8" fill="var(--s7)" rx="1"/>
+<text class="vw" x="566.3" y="159.0">11.7</text>
+<text class="vs" x="431.3" y="170.0" fill="var(--s7)">5.9</text>
+<text class="row" x="276.0" y="193.0" text-anchor="end">100%</text>
+<rect x="288" y="181" width="162.9" height="8" fill="var(--s9)" opacity="0.32" rx="1"/>
+<rect x="288" y="192" width="81.5" height="8" fill="var(--s9)" rx="1"/>
+<text class="vw" x="456.9" y="189.0">7.0</text>
+<text class="vs" x="375.5" y="200.0" fill="var(--s9)">3.5</text>
+<rect class="bg" x="33" y="217" width="325.6" height="22"/>
+<text class="grp" x="38.0" y="232.0">The same corpora, large families drawn less often</text>
+<text class="row" x="276.0" y="263.0" text-anchor="end">0%, flattened</text>
+<rect x="288" y="251" width="218.8" height="8" fill="var(--s2)" opacity="0.32" rx="1"/>
+<rect x="288" y="262" width="128.0" height="8" fill="var(--s2)" rx="1"/>
+<text class="vw" x="512.8" y="259.0">9.4</text>
+<text class="vs" x="422.0" y="270.0" fill="var(--s2)">5.5</text>
+<text class="row" x="276.0" y="293.0" text-anchor="end">60%, flattened</text>
+<rect x="288" y="281" width="244.4" height="8" fill="var(--s8)" opacity="0.32" rx="1"/>
+<rect x="288" y="292" width="62.8" height="8" fill="var(--s8)" rx="1"/>
+<text class="vw" x="538.4" y="289.0">10.5</text>
+<text class="vs" x="356.8" y="300.0" fill="var(--s8)">2.7</text>
+<rect class="bg" x="33" y="317" width="312.8" height="22"/>
+<text class="grp" x="38.0" y="332.0">30% AF-ESM held, the added families given depth</text>
+<text class="row" x="276.0" y="363.0" text-anchor="end">1.79M reps, 1 structure each</text>
+<rect x="288" y="351" width="418.9" height="8" fill="var(--s3)" opacity="0.32" rx="1"/>
+<rect x="288" y="362" width="200.1" height="8" fill="var(--s3)" rx="1"/>
+<text class="vw" x="712.9" y="359.0">18.0</text>
+<text class="vs" x="494.1" y="370.0" fill="var(--s3)">8.6</text>
+<text class="row" x="276.0" y="393.0" text-anchor="end">197,969 families, 11 each</text>
+<rect x="288" y="381" width="263.0" height="8" fill="var(--s5)" opacity="0.32" rx="1"/>
+<rect x="288" y="392" width="137.3" height="8" fill="var(--s5)" rx="1"/>
+<text class="vw" x="557.0" y="389.0">11.3</text>
+<text class="vs" x="431.3" y="400.0" fill="var(--s5)">5.9</text>
+<text class="row" x="276.0" y="423.0" text-anchor="end">26,345 families, 46 each</text>
+<rect x="288" y="411" width="281.6" height="8" fill="var(--s4)" opacity="0.32" rx="1"/>
+<rect x="288" y="422" width="100.1" height="8" fill="var(--s4)" rx="1"/>
+<text class="vw" x="575.6" y="419.0">12.1</text>
+<text class="vs" x="394.1" y="430.0" fill="var(--s4)">4.3</text>
+<rect class="bg" x="33" y="447" width="274.4" height="22"/>
+<text class="grp" x="38.0" y="462.0">No PDB at all, and mostly retrieved depth</text>
+<text class="row" x="276.0" y="493.0" text-anchor="end">Swiss-Prot + AFDB, 78% depth</text>
+<rect x="288" y="481" width="281.6" height="8" fill="var(--s6)" opacity="0.32" rx="1"/>
+<rect x="288" y="492" width="53.5" height="8" fill="var(--s6)" rx="1"/>
+<text class="vw" x="575.6" y="489.0">12.1</text>
+<text class="vs" x="347.5" y="500.0" fill="var(--s6)">2.3</text>
+<line class="ax" x1="288" x2="288" y1="50" y2="556"/>
+<text class="note" x="38.0" y="592.0">pale = scTM &gt; 0.5, solid = scRMSD &lt; 2 Å, 256 samples per corpus, temperature 1.0 with top-p 0.95.</text>
+<text class="note" x="38.0" y="610.0">The 30% rung appears twice: it is the dose series' third point and the zero-depth end of the depth series.</text>
+</svg>

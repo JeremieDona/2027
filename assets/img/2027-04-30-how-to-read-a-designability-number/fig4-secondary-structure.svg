@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" role="img">
+<style>
+  :root{--bg:#ffffff;--fg:#14181a;--mut:#5d6a6e;--fnt:#8a979b;--grid:#e3e8e8;--band:#0f766e;
+    --s1:#1d4ed8;--s2:#6d28d9;--s3:#0f766e;--s4:#b45309;--s5:#7c2d12;
+    --s6:#334155;--s7:#be185d;--s8:#4d7c0f;--s9:#b91c1c}
+  @media (prefers-color-scheme:dark){:root{--bg:#12181a;--fg:#e8edee;--mut:#9aa8ac;--fnt:#728084;
+    --grid:#2a3337;--band:#2dd4bf;
+    --s1:#60a5fa;--s2:#a78bfa;--s3:#2dd4bf;--s4:#fbbf24;--s5:#fb923c;
+    --s6:#94a3b8;--s7:#f472b6;--s8:#a3e635;--s9:#fb7185}}
+  .bg{fill:var(--bg)} .gl{stroke:var(--grid);stroke-width:1;fill:none}
+  .ax{stroke:var(--mut);stroke-width:1.4;fill:none}
+  text{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .tick{font-size:12px;fill:var(--fnt)} .lab{font-size:13px;fill:var(--mut)}
+  .ttl{font-size:14px;font-weight:600;fill:var(--fg)}
+  .pt{font-size:13px;font-weight:600;fill:var(--fg)}
+  .note{font-size:11.5px;fill:var(--mut)}
+</style>
+<rect class="bg" x="0" y="0" width="920" height="470"/>
+<text class="ttl" x="38.0" y="26.0">As the sampler narrows, helix rises and strand falls</text>
+<text class="pt" x="64.0" y="50.0">Helix fraction</text>
+<rect x="64" y="193.7" width="356" height="34.3" fill="var(--band)" opacity="0.12"/>
+<line class="gl" x1="64" x2="420" y1="312.0" y2="312.0"/>
+<text class="tick" x="54.0" y="316.0" text-anchor="end">0</text>
+<line class="gl" x1="64" x2="420" y1="278.7" y2="278.7"/>
+<text class="tick" x="54.0" y="282.7" text-anchor="end">0.1</text>
+<line class="gl" x1="64" x2="420" y1="245.3" y2="245.3"/>
+<text class="tick" x="54.0" y="249.3" text-anchor="end">0.2</text>
+<line class="gl" x1="64" x2="420" y1="212.0" y2="212.0"/>
+<text class="tick" x="54.0" y="216.0" text-anchor="end">0.3</text>
+<line class="gl" x1="64" x2="420" y1="178.7" y2="178.7"/>
+<text class="tick" x="54.0" y="182.7" text-anchor="end">0.4</text>
+<line class="gl" x1="64" x2="420" y1="145.3" y2="145.3"/>
+<text class="tick" x="54.0" y="149.3" text-anchor="end">0.5</text>
+<line class="gl" x1="64" x2="420" y1="112.0" y2="112.0"/>
+<text class="tick" x="54.0" y="116.0" text-anchor="end">0.6</text>
+<line class="gl" x1="64" x2="420" y1="78.7" y2="78.7"/>
+<text class="tick" x="54.0" y="82.7" text-anchor="end">0.7</text>
+<text class="note" x="70.0" y="187.7" fill="var(--band)">native range</text>
+<text class="tick" x="64.0" y="332.0" text-anchor="middle">top-p .95</text>
+<text class="tick" x="135.2" y="332.0" text-anchor="middle">k=100</text>
+<text class="tick" x="206.4" y="332.0" text-anchor="middle">k=50</text>
+<text class="tick" x="277.6" y="332.0" text-anchor="middle">k=20</text>
+<text class="tick" x="348.8" y="332.0" text-anchor="middle">k=10</text>
+<text class="tick" x="420.0" y="332.0" text-anchor="middle">k=5</text>
+<path d="M64.0,219.7L135.2,212.9L206.4,209.8L277.6,194.5L348.8,186.0L420.0,177.2" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="219.7" r="2.6" fill="var(--s1)"/>
+<circle cx="135.2" cy="212.9" r="2.6" fill="var(--s1)"/>
+<circle cx="206.4" cy="209.8" r="2.6" fill="var(--s1)"/>
+<circle cx="277.6" cy="194.5" r="2.6" fill="var(--s1)"/>
+<circle cx="348.8" cy="186.0" r="2.6" fill="var(--s1)"/>
+<circle cx="420.0" cy="177.2" r="2.6" fill="var(--s1)"/>
+<path d="M64.0,224.9L135.2,219.6L206.4,210.1L277.6,207.5L348.8,199.8L420.0,201.5" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="224.9" r="2.6" fill="var(--s2)"/>
+<circle cx="135.2" cy="219.6" r="2.6" fill="var(--s2)"/>
+<circle cx="206.4" cy="210.1" r="2.6" fill="var(--s2)"/>
+<circle cx="277.6" cy="207.5" r="2.6" fill="var(--s2)"/>
+<circle cx="348.8" cy="199.8" r="2.6" fill="var(--s2)"/>
+<circle cx="420.0" cy="201.5" r="2.6" fill="var(--s2)"/>
+<path d="M64.0,205.5L135.2,188.3L206.4,179.1L277.6,164.2L348.8,158.2L420.0,135.1" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="205.5" r="2.6" fill="var(--s3)"/>
+<circle cx="135.2" cy="188.3" r="2.6" fill="var(--s3)"/>
+<circle cx="206.4" cy="179.1" r="2.6" fill="var(--s3)"/>
+<circle cx="277.6" cy="164.2" r="2.6" fill="var(--s3)"/>
+<circle cx="348.8" cy="158.2" r="2.6" fill="var(--s3)"/>
+<circle cx="420.0" cy="135.1" r="2.6" fill="var(--s3)"/>
+<path d="M64.0,209.4L135.2,194.3L206.4,183.8L277.6,167.4L348.8,151.1L420.0,121.0" fill="none" stroke="var(--s4)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="209.4" r="2.6" fill="var(--s4)"/>
+<circle cx="135.2" cy="194.3" r="2.6" fill="var(--s4)"/>
+<circle cx="206.4" cy="183.8" r="2.6" fill="var(--s4)"/>
+<circle cx="277.6" cy="167.4" r="2.6" fill="var(--s4)"/>
+<circle cx="348.8" cy="151.1" r="2.6" fill="var(--s4)"/>
+<circle cx="420.0" cy="121.0" r="2.6" fill="var(--s4)"/>
+<path d="M64.0,208.2L135.2,187.9L206.4,190.5L277.6,177.6L348.8,164.5L420.0,151.3" fill="none" stroke="var(--s5)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="208.2" r="2.6" fill="var(--s5)"/>
+<circle cx="135.2" cy="187.9" r="2.6" fill="var(--s5)"/>
+<circle cx="206.4" cy="190.5" r="2.6" fill="var(--s5)"/>
+<circle cx="277.6" cy="177.6" r="2.6" fill="var(--s5)"/>
+<circle cx="348.8" cy="164.5" r="2.6" fill="var(--s5)"/>
+<circle cx="420.0" cy="151.3" r="2.6" fill="var(--s5)"/>
+<path d="M64.0,200.7L135.2,185.7L206.4,176.5L277.6,144.7L348.8,142.7L420.0,110.1" fill="none" stroke="var(--s6)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="200.7" r="2.6" fill="var(--s6)"/>
+<circle cx="135.2" cy="185.7" r="2.6" fill="var(--s6)"/>
+<circle cx="206.4" cy="176.5" r="2.6" fill="var(--s6)"/>
+<circle cx="277.6" cy="144.7" r="2.6" fill="var(--s6)"/>
+<circle cx="348.8" cy="142.7" r="2.6" fill="var(--s6)"/>
+<circle cx="420.0" cy="110.1" r="2.6" fill="var(--s6)"/>
+<path d="M64.0,205.6L135.2,180.3L206.4,161.2L277.6,135.6L348.8,114.6L420.0,105.8" fill="none" stroke="var(--s7)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="205.6" r="2.6" fill="var(--s7)"/>
+<circle cx="135.2" cy="180.3" r="2.6" fill="var(--s7)"/>
+<circle cx="206.4" cy="161.2" r="2.6" fill="var(--s7)"/>
+<circle cx="277.6" cy="135.6" r="2.6" fill="var(--s7)"/>
+<circle cx="348.8" cy="114.6" r="2.6" fill="var(--s7)"/>
+<circle cx="420.0" cy="105.8" r="2.6" fill="var(--s7)"/>
+<path d="M64.0,194.8L135.2,169.1L206.4,153.0L277.6,127.0L348.8,111.1L420.0,86.5" fill="none" stroke="var(--s8)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="194.8" r="2.6" fill="var(--s8)"/>
+<circle cx="135.2" cy="169.1" r="2.6" fill="var(--s8)"/>
+<circle cx="206.4" cy="153.0" r="2.6" fill="var(--s8)"/>
+<circle cx="277.6" cy="127.0" r="2.6" fill="var(--s8)"/>
+<circle cx="348.8" cy="111.1" r="2.6" fill="var(--s8)"/>
+<circle cx="420.0" cy="86.5" r="2.6" fill="var(--s8)"/>
+<path d="M64.0,191.4L135.2,185.0L206.4,161.3L277.6,124.5L348.8,124.3L420.0,110.0" fill="none" stroke="var(--s9)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="64.0" cy="191.4" r="2.6" fill="var(--s9)"/>
+<circle cx="135.2" cy="185.0" r="2.6" fill="var(--s9)"/>
+<circle cx="206.4" cy="161.3" r="2.6" fill="var(--s9)"/>
+<circle cx="277.6" cy="124.5" r="2.6" fill="var(--s9)"/>
+<circle cx="348.8" cy="124.3" r="2.6" fill="var(--s9)"/>
+<circle cx="420.0" cy="110.0" r="2.6" fill="var(--s9)"/>
+<line class="ax" x1="64" x2="420" y1="312" y2="312"/>
+<text class="pt" x="496.0" y="50.0">Strand fraction</text>
+<rect x="496" y="86.2" width="356" height="39.3" fill="var(--band)" opacity="0.12"/>
+<line class="gl" x1="496" x2="852" y1="312.0" y2="312.0"/>
+<text class="tick" x="486.0" y="316.0" text-anchor="end">0</text>
+<line class="gl" x1="496" x2="852" y1="257.5" y2="257.5"/>
+<text class="tick" x="486.0" y="261.5" text-anchor="end">0.05</text>
+<line class="gl" x1="496" x2="852" y1="202.9" y2="202.9"/>
+<text class="tick" x="486.0" y="206.9" text-anchor="end">0.1</text>
+<line class="gl" x1="496" x2="852" y1="148.4" y2="148.4"/>
+<text class="tick" x="486.0" y="152.4" text-anchor="end">0.15</text>
+<line class="gl" x1="496" x2="852" y1="93.8" y2="93.8"/>
+<text class="tick" x="486.0" y="97.8" text-anchor="end">0.2</text>
+<text class="note" x="502.0" y="80.2" fill="var(--band)">native range</text>
+<text class="tick" x="496.0" y="332.0" text-anchor="middle">top-p .95</text>
+<text class="tick" x="567.2" y="332.0" text-anchor="middle">k=100</text>
+<text class="tick" x="638.4" y="332.0" text-anchor="middle">k=50</text>
+<text class="tick" x="709.6" y="332.0" text-anchor="middle">k=20</text>
+<text class="tick" x="780.8" y="332.0" text-anchor="middle">k=10</text>
+<text class="tick" x="852.0" y="332.0" text-anchor="middle">k=5</text>
+<path d="M496.0,122.8L567.2,113.0L638.4,113.9L709.6,132.0L780.8,154.8L852.0,169.2" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="122.8" r="2.6" fill="var(--s1)"/>
+<circle cx="567.2" cy="113.0" r="2.6" fill="var(--s1)"/>
+<circle cx="638.4" cy="113.9" r="2.6" fill="var(--s1)"/>
+<circle cx="709.6" cy="132.0" r="2.6" fill="var(--s1)"/>
+<circle cx="780.8" cy="154.8" r="2.6" fill="var(--s1)"/>
+<circle cx="852.0" cy="169.2" r="2.6" fill="var(--s1)"/>
+<path d="M496.0,113.1L567.2,113.0L638.4,120.7L709.6,115.2L780.8,128.1L852.0,119.7" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="113.1" r="2.6" fill="var(--s2)"/>
+<circle cx="567.2" cy="113.0" r="2.6" fill="var(--s2)"/>
+<circle cx="638.4" cy="120.7" r="2.6" fill="var(--s2)"/>
+<circle cx="709.6" cy="115.2" r="2.6" fill="var(--s2)"/>
+<circle cx="780.8" cy="128.1" r="2.6" fill="var(--s2)"/>
+<circle cx="852.0" cy="119.7" r="2.6" fill="var(--s2)"/>
+<path d="M496.0,123.6L567.2,115.1L638.4,124.8L709.6,159.2L780.8,166.8L852.0,208.6" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="123.6" r="2.6" fill="var(--s3)"/>
+<circle cx="567.2" cy="115.1" r="2.6" fill="var(--s3)"/>
+<circle cx="638.4" cy="124.8" r="2.6" fill="var(--s3)"/>
+<circle cx="709.6" cy="159.2" r="2.6" fill="var(--s3)"/>
+<circle cx="780.8" cy="166.8" r="2.6" fill="var(--s3)"/>
+<circle cx="852.0" cy="208.6" r="2.6" fill="var(--s3)"/>
+<path d="M496.0,123.8L567.2,114.3L638.4,118.1L709.6,147.8L780.8,174.5L852.0,226.7" fill="none" stroke="var(--s4)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="123.8" r="2.6" fill="var(--s4)"/>
+<circle cx="567.2" cy="114.3" r="2.6" fill="var(--s4)"/>
+<circle cx="638.4" cy="118.1" r="2.6" fill="var(--s4)"/>
+<circle cx="709.6" cy="147.8" r="2.6" fill="var(--s4)"/>
+<circle cx="780.8" cy="174.5" r="2.6" fill="var(--s4)"/>
+<circle cx="852.0" cy="226.7" r="2.6" fill="var(--s4)"/>
+<path d="M496.0,120.4L567.2,120.8L638.4,107.7L709.6,123.1L780.8,156.7L852.0,185.2" fill="none" stroke="var(--s5)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="120.4" r="2.6" fill="var(--s5)"/>
+<circle cx="567.2" cy="120.8" r="2.6" fill="var(--s5)"/>
+<circle cx="638.4" cy="107.7" r="2.6" fill="var(--s5)"/>
+<circle cx="709.6" cy="123.1" r="2.6" fill="var(--s5)"/>
+<circle cx="780.8" cy="156.7" r="2.6" fill="var(--s5)"/>
+<circle cx="852.0" cy="185.2" r="2.6" fill="var(--s5)"/>
+<path d="M496.0,127.2L567.2,128.1L638.4,132.7L709.6,168.3L780.8,155.8L852.0,200.3" fill="none" stroke="var(--s6)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="127.2" r="2.6" fill="var(--s6)"/>
+<circle cx="567.2" cy="128.1" r="2.6" fill="var(--s6)"/>
+<circle cx="638.4" cy="132.7" r="2.6" fill="var(--s6)"/>
+<circle cx="709.6" cy="168.3" r="2.6" fill="var(--s6)"/>
+<circle cx="780.8" cy="155.8" r="2.6" fill="var(--s6)"/>
+<circle cx="852.0" cy="200.3" r="2.6" fill="var(--s6)"/>
+<path d="M496.0,120.1L567.2,133.4L638.4,149.7L709.6,178.4L780.8,211.7L852.0,242.0" fill="none" stroke="var(--s7)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="120.1" r="2.6" fill="var(--s7)"/>
+<circle cx="567.2" cy="133.4" r="2.6" fill="var(--s7)"/>
+<circle cx="638.4" cy="149.7" r="2.6" fill="var(--s7)"/>
+<circle cx="709.6" cy="178.4" r="2.6" fill="var(--s7)"/>
+<circle cx="780.8" cy="211.7" r="2.6" fill="var(--s7)"/>
+<circle cx="852.0" cy="242.0" r="2.6" fill="var(--s7)"/>
+<path d="M496.0,134.9L567.2,152.9L638.4,165.5L709.6,184.7L780.8,193.5L852.0,228.9" fill="none" stroke="var(--s8)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="134.9" r="2.6" fill="var(--s8)"/>
+<circle cx="567.2" cy="152.9" r="2.6" fill="var(--s8)"/>
+<circle cx="638.4" cy="165.5" r="2.6" fill="var(--s8)"/>
+<circle cx="709.6" cy="184.7" r="2.6" fill="var(--s8)"/>
+<circle cx="780.8" cy="193.5" r="2.6" fill="var(--s8)"/>
+<circle cx="852.0" cy="228.9" r="2.6" fill="var(--s8)"/>
+<path d="M496.0,146.5L567.2,145.0L638.4,165.2L709.6,196.3L780.8,193.5L852.0,214.6" fill="none" stroke="var(--s9)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="496.0" cy="146.5" r="2.6" fill="var(--s9)"/>
+<circle cx="567.2" cy="145.0" r="2.6" fill="var(--s9)"/>
+<circle cx="638.4" cy="165.2" r="2.6" fill="var(--s9)"/>
+<circle cx="709.6" cy="196.3" r="2.6" fill="var(--s9)"/>
+<circle cx="780.8" cy="193.5" r="2.6" fill="var(--s9)"/>
+<circle cx="852.0" cy="214.6" r="2.6" fill="var(--s9)"/>
+<line class="ax" x1="496" x2="852" y1="312" y2="312"/>
+<text class="lab" x="460.0" y="358.0" text-anchor="middle">sampler, wide to narrow</text>
+<line x1="64" x2="86" y1="386" y2="386" stroke="var(--s1)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="93.0" y="390.0" fill="var(--s1)">curated, natural</text>
+<line x1="221.4" x2="243.4" y1="386" y2="386" stroke="var(--s2)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="250.4" y="390.0" fill="var(--s2)">curated, flattened</text>
+<line x1="391.6" x2="413.6" y1="386" y2="386" stroke="var(--s3)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="420.6" y="390.0" fill="var(--s3)">+30% breadth</text>
+<line x1="523.4000000000001" x2="545.4000000000001" y1="386" y2="386" stroke="var(--s4)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="552.4" y="390.0" fill="var(--s4)">+30% depth</text>
+<line x1="642.4000000000001" x2="664.4000000000001" y1="386" y2="386" stroke="var(--s5)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="671.4" y="390.0" fill="var(--s5)">+30% mixed</text>
+<line x1="64" x2="86" y1="410" y2="410" stroke="var(--s6)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="93.0" y="414.0" fill="var(--s6)">no PDB</text>
+<line x1="189.4" x2="211.4" y1="410" y2="410" stroke="var(--s7)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="218.4" y="414.0" fill="var(--s7)">+60% AF-ESM</text>
+<line x1="314.8" x2="336.8" y1="410" y2="410" stroke="var(--s8)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="343.8" y="414.0" fill="var(--s8)">+60% flattened</text>
+<line x1="459.40000000000003" x2="481.40000000000003" y1="410" y2="410" stroke="var(--s9)" stroke-width="2.4" stroke-linecap="round"/>
+<text class="note" x="488.4" y="414.0" fill="var(--s9)">100% AF-ESM</text>
+<text class="note" x="64.0" y="444.0">mean over 256 samples per cell; native bands span PDB and AlphaFold SwissProt, assigned with DSSP</text>
+</svg>

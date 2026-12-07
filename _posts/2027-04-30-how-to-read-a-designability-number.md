@@ -177,7 +177,7 @@ The nine corpora vary along the two axes set out above: what the corpus contains
 
 ### What the corpus contains
 
-The clearest series replaces the curated mixture, PDB plus AlphaFold SwissProt, with AFDB and ESM Atlas predictions at four doses. Those predictions are not junk: they are AF-ESM representatives filtered at pLDDT > 80 and length 16 to 512, the same confidence bar Genie 2 applies to its own training set.
+The clearest series replaces the curated mixture, PDB plus AlphaFold SwissProt, with AFDB and ESM Atlas predictions at four doses. Those predictions are AF-ESM representatives filtered at pLDDT > 80 and length 16 to 512, the same confidence bar Genie 2 applies to its own training set.
 
 {% include figure.liquid path="assets/img/2027-04-30-how-to-read-a-designability-number/fig6-corpus-bars.svg" class="img-fluid" caption="Figure 2. The corpus axis at temperature 1.0 with top-p 0.95, grouped by experiment." %}
 
@@ -201,7 +201,7 @@ The 30% AF-ESM share of each batch is fixed across the three models; only the co
 
 {% include figure.liquid path="assets/img/2027-04-30-how-to-read-a-designability-number/fig5-spine.svg" class="img-fluid" caption="Figure 3. The 30% dose at three depths, with Wilson 95% intervals." %}
 
-Unlike the dose ladder, this series does not trade PDB or SwissProt for predictions. Each model still sees every PDB chain 12.8 times and every SwissProt chain 19.1 times; only the 30% AF-ESM slice changes. The statistics are weaker than the design. The endpoints, 22 of 256 against 11 of 256, give $$p = 0.048$$ on a two-proportion test, the intervals drawn above overlap, and the middle corpus was built after the two endpoints looked close.
+Unlike the dose ladder, this series does not trade PDB or SwissProt for predictions. Each model still sees every PDB chain 12.8 times and every SwissProt chain 19.1 times; only the 30% AF-ESM slice changes. The statistics are weaker than the design. The endpoints, 22 of 256 against 11 of 256, give $$p = 0.048$$ on a two-proportion test, and the intervals drawn above overlap.
 
 Across all nine corpora the strict-bar range runs from 2.3% on the no-PDB mixture to 11.7% on the curated one. The direction agrees with FoldFlow-2's single controlled pair.
 
@@ -236,7 +236,7 @@ A corpus that was 40% experimental or SwissProt becomes 3.8% experimental or Swi
 deduplication alone. So we trained two models. **A** holds the source shares at the original 18/22/36/24 and changes only the deduplication. **B** takes the representatives as they come, which is what the published recipes do. 
 Both train on the same 509,173 chains; only the sampling weights differ.
 
-The baseline is the dose-ladder model at 60% added AF-ESM: all 2.5 million chains in the pool, the same 18/22/36/24 source shares that A targets, and 5.9% at the wide sampler in the corpus section above. Each cell below gives the weak bar, scTM > 0.5, then the strict bar, scRMSD < 2 Å:
+The baseline is the model at 60% added AF-ESM: all 2.5 million chains in the pool, the same 18/22/36/24 source shares that A targets, and 5.9% at the wide sampler in the corpus section above. Each cell below gives the weak bar, scTM > 0.5, then the strict bar, scRMSD < 2 Å:
 
 | Sampler | 60% dose, all chains | A, one per fold, shares held | B, one per fold, shares as they fall |
 | :--- | ---: | ---: | ---: |
@@ -263,15 +263,15 @@ $$k = 100, 50, 20, 10$$ and $$k = 5$$.
 
 {% include figure.liquid path="assets/img/2027-04-30-how-to-read-a-designability-number/fig1-designability-ladder.svg" class="img-fluid" caption="Figure 4. Designability against sampler width, nine corpora, strict bar." %}
 
-The main conclusion we can draw from figure 4 is that every corpus rises as the sampler narrows. 
+The main conclusion we can draw from figure 4 is that the designablity rises as the sampler narrows for every corpus. 
 However, the order between the corpora is not consistent as the sampler narrows.
 Indeed, the Spearman correlation between the designability at the base sampler (top-p 0.95) and at $$k = 5$$ is 0.62.
 So corpora are comparable only at the sampler they were measured under.
 
-Figure 4 also shows that the sampler moves designability more than the corpus does. 
-At temperature 1.0 with top-p 0.95 the nine corpora span about nine points at the strict bar, on one seed. 
-Narrow the best of them to $$k = 5$$ and it gains about thirty-five, from 11.7% to 46.9%. 
-Scoring all nine models under all six samplers gives fifty-four numbers from one ProteinMPNN and ESMFold pipeline, and those numbers run from 2.0% to 51.2%.
+Figure 4 also shows that the sampler moves designability far more than the corpus does. 
+At temperature 1.0 with top-p 0.95 the nine corpora span about nine points at the strict scRMSD < 2A threshold. 
+Narrowing the best of model sampler to $$k = 5$$ and it the models designability goes from 11.7% to 46.9%. 
+The nine corpora and six samplers make fifty-four cells, all scored by the same ProteinMPNN and ESMFold pipeline. Designability across them runs from 2.0% to 51.2%, a factor of twenty-five.
 
 The top of that range is not the curated corpus. It is the depth-heavy 30% AF-ESM corpus (the one that shows about 46 structures per fold). 
 Under the wide sampler it reads 4.3%. At $$k = 5$$ it reads 51.2%, the highest number anywhere in the grid. A corpus that sits well down the ranking under one sampling rule can lead under another, so no corpus ranking holds across samplers.
@@ -286,9 +286,9 @@ Thirty-five points is a large gain. If it came free, the right conclusion would 
 
 {% include figure.liquid path="assets/img/2027-04-30-how-to-read-a-designability-number/fig2-cost-plane.svg" class="img-fluid" caption="Figure 5. Designability against proximity to the training set; each path is one model." %}
 
-We report how each model moves as we narrow the sampler, from its base sampler to $$k = 5$$. The horizontal axis is the median TM-score to one common reference, the 617,553 PDB and Swiss-Prot chains, so moving right means the samples look more like known structures. For the curated models that reference is also their training set. They finish near 0.99: at that point the outputs are copies of training structures, and that is where their designability is highest.
+We report how each model moves as we narrow the sampler, from its base sampler to $$k = 5$$. The horizontal axis is the median TM-score to a reference set we keep the same for every model: the 617,553 PDB and Swiss-Prot chains. Moving right therefore means the samples look more like known structures. For the curated models that reference set is also their training set. They finish near 0.99: at that point the outputs are copies of training structures, and that is where their designability is highest.
 
-The paths separate the corpora in a way one designability number cannot. The models that gain the most from narrowing are the ones that converge hardest onto the reference: the curated corpora travel from 0.51 to 0.99. The broad corpora start closer, at about 0.58, and stop near 0.78. They never reach reproduction, and they never reach the highest designability either.
+Every model moves right as the sampler narrows, and the models that move furthest gain the most designability. Curated models go from 0.51 to 0.99. Broad models start between 0.53 and 0.58 and stop near 0.78. The 0.99 is available only to the curated models: the reference is their training set, so a copied PDB chain scores here and a copied ESM Atlas chain does not. Searched against their own four-source training split, four of the broad models read 0.65 to 0.67 at the base sampler, above the curated pair's 0.50 and 0.51.
 
 This observation is not new in kind. Trippe et al. reported it first, on one model and one
 corpus <d-cite key="trippe2023diffusion"></d-cite>:
@@ -319,13 +319,13 @@ Narrowing the sampler walks the samples toward the families the model saw most o
 
 {% include figure.liquid path="assets/img/2027-04-30-how-to-read-a-designability-number/fig4-secondary-structure.svg" class="img-fluid" caption="Figure 7. Helix and strand fraction against sampler width, with the native ranges." %}
 
-Each panel reports one quantity, with the nine corpora in the same colours as above. The shaded band is the native range, measured on real chains with DSSP <d-cite key="kabsch1983dssp"></d-cite>: PDB chains are 25.2% helix and 20.7% strand, and AlphaFold SwissProt chains are 35.5% and 17.1%.
+Each panel reports one the secondary structure abundance, with the nine corpora in the same colours as above. The shaded band is the native range, measured on real chains with DSSP <d-cite key="kabsch1983dssp"></d-cite>: PDB chains are 25.2% helix and 20.7% strand, and AlphaFold SwissProt chains are 35.5% and 17.1%.
 
-We find that narrowing the sampler raises helix and lowers strand, for every corpus. At $$k = 5$$ the broad-corpus models produce chains that are 61% to 68% helix and 6% to 10% strand, well outside that band. The radius of gyration rises with them, from about 20 Å at the wide sampler to 41 Å. For reference, a compact globular chain of 220 residues, the mean length at $$k = 5$$, sits near 17 Å. 
+We find that narrowing the sampler raises helix and lowers strand, for every corpus. At $$k = 5$$ the broad-corpus models produce chains that are 61% to 68% helix and 6% to 10% strand, well outside that band. The radius of gyration rises with them, from about 20 Å at the wide sampler to 41 Å. 
+For reference, a compact globular chain of 220 residues, (which corresponds to the mean length at $$k = 5$$), sits near 17 Å. 
 What the sampler gains in designability it spends on extended helical chains rather than compact folded domains.
 
-Helix fraction and proximity to the training set move together. 
-Within a corpus their correlations with designability are $$+0.92$$ and $$+0.93$$, and our six sampler settings cannot separate them, so we read them as one movement seen two ways. However, the sign flips across corpora: the most helical corpus at the wide sampler is the worst performing. Note that mean length also runs from 163 to 231 residues along the grid. We record that under Limitations, and we do not adjust designability for it.
+Inside one model, designability, helix fraction and proximity to the training set rise together as the sampler narrows, at $$+0.92$$ and $$+0.93$$. We cannot say which one carries the gain.
 
 ---
 
@@ -334,22 +334,23 @@ Within a corpus their correlations with designability are $$+0.92$$ and $$+0.93$
 
 We held the architecture, the optimiser, the schedule and the scorer fixed, and we moved two terms: the training corpus and the sampling rule.
 
-The corpus moves designability, but its two axes are not the same size. We find the largest move to be composition: at the same training budget, curated PDB plus SwissProt gives 11.7% at the strict bar; mostly high-confidence AFDB and ESM Atlas gives 3.5%. 
+The corpus moves designability. 
+We find the largest move to be composition: at the same training budget, curated PDB plus SwissProt gives 11.7% at the strict bar; mostly high-confidence AFDB and ESM Atlas gives 3.5%. 
 How structures are weighted during training costs less. Flattening large families, deepening the AF-ESM slice and keeping one chain per fold each cost a few points. The exception is when one chain per fold also lets the experimental share collapse, as in Genie-style recipes. 
-Each corpus was trained once, so gaps of a few points between corpora are directional, not a settled ranking. 
+Note that, each corpus was trained once, so gaps of a few points between corpora are directional, not a settled ranking. 
 
 Our study shows that the sampling rule moves the designability by much more. Proteina and FoldFlow-2 had already shown that a sampling hyperparameter can swing designability by tens of points, and both report diversity or novelty beside those swings. We measure the same fact across nine corpora: narrowing top-k raises designability from 11.7% to 46.9% on the best wide-sampler corpus.
 However, those extra points come from samples that sit nearer the training set, on its biggest families, and further outside the native secondary-structure range. 
-On that corpus the number of distinct folds, counted as single-linkage clusters at TM 0.5, falls from 224 at the wide sampler to 36 at $$k = 5$$, and the median sample goes from TM 0.40 to TM 0.99 from its nearest sibling in the same batch.
+On that corpus a batch also loses its variety: it covers 224 distinct folds at the wide sampler and 36 at $$k = 5$$.
 
-The fraction at the start of this post is not a property of a generator. It is the outcome of a protocol: a training mixture, a sampling rule, and a refolding check, reported as one percentage. In our experiments, the sampling rule moved that percentage more than the training mixture did, and the extra points come from replication: near-duplicates of training chains, drawn from the training set's largest families, with fewer distinct folds in each batch.
+The headline designability number at the start of this post is not a property of a single generator. We showed that we must read it as the outcome of a protocol: a training mixture, a sampling rule, and a refolding check, reported as one percentage. In our experiments, the sampling rule moved that percentage more than the training mixture did, and the extra points come from replication: near-duplicates of training chains, drawn from the training set's largest families, with fewer distinct folds in each batch.
 
 ---
 
 ## Limitations
 
-**The models are weak.** The best reaches 11.7% at the strict bar. Whether the same effects hold
-for a model that is 90% designable is untested here. The evidence against that worry is external. Proteina's own pair of 35.4% and 99.0%, and FoldFlow-2's 0.104 to 0.976, show that the sampler term is large at the top of the range as well. Both are flow-matching models, so the effect is not specific to autoregressive sampling either.
+**The models are weak.** The best reaches 11.7% at the strict bar. Whether the same effects hold for a model that is 90% designable is untested here. 
+The evidence against that worry is external. Proteina's own pair of 35.4% and 99.0%, and FoldFlow-2's 0.104 to 0.976, show that the sampler term is large at the top of the range as well. Both are flow-matching models, so the effect is not specific to autoregressive sampling either.
 
 **One seed per corpus.** We trained each corpus once, and our intervals cover sampling noise only. Gaps of a few points between corpora therefore give a direction, not a ranking. The sampler effect is far larger than that: every corpus moves by tens of points.
 

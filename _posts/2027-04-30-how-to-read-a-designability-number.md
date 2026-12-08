@@ -47,8 +47,7 @@ In this post, we ask what moves the designability of generated structures.
 First, we argue that three components produce the designability together: the corpus the model was trained on, the rule used to draw samples from the model, and the scorer that judges the samples.
 Published generators differ in all three at once, which is what makes them hard to compare.
 
-We measure what each of those three terms is worth.
-In order to do so, we fix the architecture, the optimiser, the schedule, the number of steps and the scoring pipeline.
+We measure what the corpus and the sampler are each worth, holding the scorer fixed and reporting every number at both of the bars the field uses.
 We train nine models, varying only the training corpus.
 We then sample and evaluate each trained model under the same six samplers.
 Finally, every produced number comes from the same code and the same budget of 256 samples per trained model.
@@ -334,7 +333,7 @@ Our study shows that the sampling rule moves the designability by much more. Pro
 We looked at what those extra points are made of. The generated structures of narrow samplers sit nearer to the training set, on its biggest families, and further outside the native secondary-structure range.
 On that corpus a batch also loses its variety: it covers 224 distinct folds at the wide sampler and 36 at $$k = 5$$.
 
-The headline designability number at the start of this post is not a property of a single generator. We showed that we must read it as the outcome of a protocol: a training mixture, a sampling rule, and a refolding check, reported as one percentage. In our experiments, the sampling rule moved that percentage more than the training mixture did, and the extra points come from replication: near-duplicates of training chains, drawn from the training set's largest families, with fewer distinct folds in each batch.
+The headline designability number at the start of this post is not a property of a single generator. We showed that we must read it as the outcome of a protocol: a training mixture, a sampling rule, and a refolding check, reported as one percentage. In our experiments, the sampling rule moved that percentage more than the training mixture did, and the extra points come with replication: near-duplicates of training chains, drawn from the training set's largest families, with fewer distinct folds in each batch.
 
 ---
 
